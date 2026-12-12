@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillSwap — share what you know, learn what you love.">
+  <title>SkillSwap — Learn together, grow together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="s.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SkillSwap home"><span class="brand-mark">⇄</span> skill<span>swap</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#how">How it works</a><a href="#explore">Explore skills</a><a href="#mission">Our mission</a><a href="#post">Post a swap</a>
+    </nav>
+    <div class="header-actions"><button class="btn btn-text" data-auth="login">Log in</button><button class="btn btn-dark" data-auth="signup">Join for free <span>↗</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> A community powered by sharing</div>
+        <h1>Your skills are<br>someone else’s <em>superpower.</em></h1>
+        <p class="hero-lead">Trade knowledge, meet curious people, and learn something new — without spending a rupee.</p>
+        <div class="hero-actions"><button class="btn btn-primary btn-large" data-auth="signup">Find your skill match <span>→</span></button><a class="text-link" href="#explore">Explore the community <span>↘</span></a></div>
+        <div class="social-proof"><div class="avatar-stack"><span>R</span><span>A</span><span>M</span><span>+</span></div><div><strong>8,400+ curious minds</strong><small>learning and sharing together</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Skill exchange illustration">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="floating-note note-top"><span class="note-icon purple">✦</span><div><b>Teach what you know</b><small>Your knowledge has value</small></div></div>
+        <div class="swap-visual"><div class="visual-person person-left"><span>🎨</span><b>Design</b><small>Creative skills</small></div><div class="swap-symbol">⇄</div><div class="visual-person person-right"><span>💻</span><b>Code</b><small>Tech skills</small></div><div class="visual-caption">A fair exchange. A brighter future.</div></div>
+        <div class="floating-note note-bottom"><span class="note-icon mint">✓</span><div><b>100% free to swap</b><small>No payments. Just progress.</small></div></div>
+      </div>
+      <div class="hero-metrics"><div><strong data-count="8400">0</strong><span>Community members</span></div><div><strong data-count="3200">0</strong><span>Successful swaps</span></div><div><strong data-count="120">0</strong><span>Skill categories</span></div><div><strong data-count="42">0</strong><span>Countries reached</span></div></div>
+    </section>
+
+    <section class="section section-soft" id="how">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="kicker">THE SIMPLE WAY TO GROW</span><h2>Four steps. <em>Endless possibilities.</em></h2></div><p>Learning feels better when it goes both ways. Here’s how to get started.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><div class="step-icon lilac">✍</div><h3>Share your skills</h3><p>Tell the community what you can teach and what you’re excited to learn.</p></article>
+          <article class="step-card"><span class="step-number">02</span><div class="step-icon peach">⌕</div><h3>Find your match</h3><p>Explore people with complementary skills, interests, and learning goals.</p></article>
+          <article class="step-card"><span class="step-number">03</span><div class="step-icon mint">⇄</div><h3>Connect & exchange</h3><p>Reach out, choose a format, and start sharing knowledge at your pace.</p></article>
+          <article class="step-card"><span class="step-number">04</span><div class="step-icon yellow">★</div><h3>Grow together</h3><p>Share feedback, build your reputation, and discover your next skill.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="kicker">GOOD PEOPLE. GREAT SKILLS.</span><h2>Find your next <em>skill swap.</em></h2></div><p>Browse real exchange ideas from our sample community, or search for a skill you love.</p></div>
+        <div class="explore-toolbar"><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search Python, guitar, design..." aria-label="Search skills"><button id="searchButton">Search</button></div><span class="result-count" id="resultCount">6 swap ideas</span></div>
+        <div class="category-list" id="skillTags"></div>
+        <div class="cards-grid" id="cardsGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No swaps match that search yet. Try another skill or post your own offer!</p>
+      </div>
+    </section>
+
+    <section class="section mission-section" id="mission">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="kicker">WHY WE EXIST</span><h2>Learning should be <em>for everyone.</em></h2></div><p>We believe everyone has something valuable to share — and everyone deserves the chance to learn.</p></div>
+        <div class="mission-grid">
+          <article><span>🌍</span><h3>Bring people together</h3><p>Connect across backgrounds, places, and experiences through shared curiosity.</p></article>
+          <article><span>📚</span><h3>Make knowledge move</h3><p>Turn everyday expertise into opportunities for someone else to grow.</p></article>
+          <article><span>🤝</span><h3>Build a helpful community</h3><p>Encourage collaboration, trust, and lifelong learning.</p></article>
+          <article><span>♡</span><h3>Keep learning accessible</h3><p>Remove the price tag and make skill development more inclusive.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="post">
+      <div class="section-wrap post-layout">
+        <div class="post-intro"><span class="kicker">YOUR TURN TO SHARE</span><h2>What can you <em>teach today?</em></h2><p>Every great exchange starts with one simple offer. Add your skills and let the right people find you.</p><div class="post-tip"><span>✦</span><p><b>Little tip</b><br>Be specific about what you can teach. It helps you find a better match.</p></div></div>
+        <form class="post-form" id="swapForm">
+          <div class="form-title"><div><h3>Create a swap offer</h3><p>It’s free and takes less than two minutes.</p></div><span class="form-step">01 / 01</span></div>
+          <div class="form-grid">
+            <label>Your name<input id="f_name" name="name" placeholder="e.g. Riya Sharma" required></label>
+            <label>Your location<input id="f_location" name="location" placeholder="e.g. Agra, India"></label>
+            <label>I can teach<input id="f_offer" name="offer" placeholder="e.g. Python basics" required></label>
+            <label>I want to learn<input id="f_want" name="want" placeholder="e.g. UI design" required></label>
+            <label>Experience level<select id="f_level" name="level"><option value="">Choose a level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option><option>Expert</option></select></label>
+            <label>Preferred format<select id="f_format" name="format"><option value="">Choose a format</option><option>Online</option><option>In-person</option><option>Both</option><option>Chat / Email</option></select></label>
+            <label class="full-width">A little about your swap<textarea id="f_desc" name="description" rows="3" placeholder="What can you help someone with? What are you hoping to learn?"></textarea></label>
+          </div>
+          <button class="btn btn-primary btn-large submit-btn" type="submit">Publish my swap <span>→</span></button>
+          <p class="form-note">By posting, you agree to be kind, respectful, and open to learning.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section stories-section">
+      <div class="section-wrap"><div class="section-heading"><div><span class="kicker">KIND WORDS, BIG GROWTH</span><h2>Small swaps. <em>Big stories.</em></h2></div><p>A little knowledge shared can make a huge difference.</p></div>
+        <div class="stories-grid">
+          <article class="story-card"><div class="stars">★★★★★</div><p>“I taught yoga for a few weeks and learned the basics of web development in return. I finally built my own portfolio!”</p><div class="story-person"><span class="person-avatar avatar-purple">P</span><div><b>Priya M.</b><small>Yoga → Web development</small></div></div></article>
+          <article class="story-card featured-story"><div class="stars">★★★★★</div><p>“I exchanged photography lessons for Spanish practice. I made a friend, learned a language, and found a new creative hobby.”</p><div class="story-person"><span class="person-avatar avatar-peach">A</span><div><b>Arjun K.</b><small>Photography → Spanish</small></div></div></article>
+          <article class="story-card"><div class="stars">★★★★★</div><p>“As a student, paid courses weren’t always an option. SkillSwap helped me trade Excel knowledge for cooking lessons.”</p><div class="story-person"><span class="person-avatar avatar-mint">S</span><div><b>Sara L.</b><small>Excel → Cooking</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta"><div class="cta-orb"></div><div class="section-wrap cta-content"><span class="kicker">YOUR NEXT CHAPTER STARTS HERE</span><h2>Know something.<br><em>Learn something.</em></h2><p>Join a community where everyone has something to teach — and something to discover.</p><button class="btn btn-light btn-large" data-auth="signup">Join SkillSwap for free <span>↗</span></button></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">⇄</span> skill<span>swap</span></a><div class="footer-links"><a href="#how">How it works</a><a href="#explore">Explore</a><a href="#mission">Mission</a><a href="#post">Post a swap</a></div><p>© 2026 SkillSwap. Made for curious minds. ♡</p></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="modal-mark">⇄</div>
+      <span class="kicker">WELCOME TO THE COMMUNITY</span><h2 id="modalTitle">Create your account</h2><p id="modalSubtitle">Start sharing skills and discovering new ones.</p>
+      <form id="authForm"><label id="authNameLabel">Full name<input id="authName" placeholder="Your name"></label><label>Email address<input id="authEmail" type="email" placeholder="you@example.com" required></label><label>Password<input id="authPassword" type="password" minlength="6" placeholder="At least 6 characters" required></label><button class="btn btn-primary btn-large auth-submit" type="submit" id="authSubmit">Create free account →</button></form>
+      <p class="switch-auth" id="switchAuth">Already have an account? <button type="button" id="switchAuthButton">Log in</button></p>
+      <small class="demo-note">Demo interface — connect a backend to enable real accounts.</small>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
